@@ -90,9 +90,3 @@ A full-stack learning management system for Nexus Academy, focused on project-ba
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tonetor777&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&cache_seconds=86400" alt="GitHub stats, including all-time commits" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tonetor777&layout=compact&langs_count=8&theme=github_dark&hide_border=true&cache_seconds=86400" alt="Top languages" />
 </p>
-
-### Contribution calendar
-
-<p align="center">
-  <a href="https://github.com/Tonetor777"><img src="https://ghchart.rshah.org/Tonetor777" alt="Robel's GitHub contribution calendar" /></a>
-</p>
