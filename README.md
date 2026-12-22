@@ -4,7 +4,7 @@
 <p align="center">
   <a href="mailto:robelsisay45@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/robel-sisay-b81993225"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://tonetor777.github.io"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://robel-sisay.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Tonetor777"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
@@ -87,6 +87,6 @@ A full-stack learning management system for Nexus Academy, focused on project-ba
 ## GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Tonetor777&theme=dark&hide_border=false&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tonetor777&theme=dark&hide_border=false&layout=compact" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tonetor777&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&cache_seconds=86400" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tonetor777&layout=compact&langs_count=8&theme=github_dark&hide_border=true&cache_seconds=86400" alt="Top languages" />
 </p>
